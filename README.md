@@ -1,16 +1,40 @@
-## Hi there 👋
+# Hi there, I'm LemonParker 🍃
 
-<!--
-**LemonParker/LemonParker** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Frontend engineer. Learning by breaking.
 
-Here are some ideas to get you started:
+I'm a frontend engineer. Code. Coffee. Repeat. Writing from Eindhoven Netherlands.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Things I'm into
+
+- clean code
+- debugging
+
+## Beyond code
+
+- Big on indie games
+- Collecting hobbies faster than time
+
+## Right now
+
+- 🔨 Building a self-hosted dashboard
+- 🧪 Exploring testing
+- 📚 Learning Rust and Ruby
+
+## Who am I
+
+- 💬 Ask me about databases
+- 🔭 Currently building a bot for personal use
+- 🌱 Learning Czech and Dutch
+- 📍 Based in Eindhoven Netherlands
+
+## Fun fact
+
+- ⚡ I debug better after coffee.
+
+## Tech I use
+
+- Ruby, TypeScript, React & Node.js, Rust, TypeScript & Node.js, C, C & Linux, Go & Docker
+
+---
+
+_Talk is cheap. Show me the code. — Linus Torvalds_
